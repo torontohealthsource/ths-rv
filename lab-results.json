@@ -3,15 +3,41 @@
   "counted_on": "2026-12-10",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 262,
-    "distinct_products": 123,
-    "reports_with_purity": 198,
-    "avg_purity": 99.01,
+    "total_reports": 264,
+    "distinct_products": 124,
+    "reports_with_purity": 199,
+    "avg_purity": 99.02,
     "min_purity": 93.844,
     "max_purity": 99.99,
     "below_98_count": 36
   },
   "reports": [
+    {
+      "product": "BPC-157 / TB-500 Blend 5mg/5mg",
+      "batch": "BPCTB13",
+      "purity_pct": null,
+      "mass": "10.31 mg",
+      "result_date": "2026-12-02",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/257665-Healing_Blend_9AKMTDG9Z1IA",
+      "dimer_pct": null,
+      "endotoxin": "8.482 EU/vial",
+      "endotoxin_date": "2026-12-01",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/257666-Healing_Blend_3Z31U72CHLKM"
+    },
+    {
+      "product": "Cagrilintide 10mg",
+      "batch": "CAG03",
+      "purity_pct": 99.91,
+      "mass": "9.18 mg",
+      "result_date": "2026-12-02",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/257671-Cagrilintide_8M1SEEKUHXS8",
+      "dimer_pct": null,
+      "endotoxin": "3.256 EU/vial",
+      "endotoxin_date": "2026-12-01",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/257672-Cagrilintide_Y26FELAIXCEQ"
+    },
     {
       "product": "KPV 10mg",
       "batch": "KPV05",
