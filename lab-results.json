@@ -3,7 +3,7 @@
   "counted_on": "2026-12-15",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 264,
+    "total_reports": 265,
     "distinct_products": 124,
     "reports_with_purity": 199,
     "avg_purity": 99.02,
@@ -12,6 +12,19 @@
     "below_98_count": 36
   },
   "reports": [
+    {
+      "product": "KLOW Blend 80mg",
+      "batch": "KLOW08",
+      "purity_pct": null,
+      "mass": "81.93 mg",
+      "result_date": "2026-12-15",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/262523-KLOW_Blend_NVQWS6JIFJUJ",
+      "dimer_pct": null,
+      "endotoxin": null,
+      "endotoxin_date": null,
+      "endotoxin_report_url": null
+    },
     {
       "product": "BPC-157 / TB-500 Blend 5mg/5mg",
       "batch": "BPCTB13",
