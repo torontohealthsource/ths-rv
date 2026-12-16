@@ -3,15 +3,28 @@
   "counted_on": "2026-12-16",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 265,
+    "total_reports": 266,
     "distinct_products": 124,
-    "reports_with_purity": 199,
+    "reports_with_purity": 200,
     "avg_purity": 99.02,
     "min_purity": 93.844,
     "max_purity": 99.99,
     "below_98_count": 36
   },
   "reports": [
+    {
+      "product": "Retatrutide 10mg",
+      "batch": "RET33",
+      "purity_pct": 99.56,
+      "mass": "11.58 mg",
+      "result_date": "2026-11-12",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/251288-Retatrutide_SG8ITHEKGVWE",
+      "dimer_pct": null,
+      "endotoxin": "<1 EU/vial",
+      "endotoxin_date": "2026-11-11",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/251289-Retatrutide_EQEKD26PP6KC"
+    },
     {
       "product": "KLOW Blend 80mg",
       "batch": "KLOW08",
@@ -21,9 +34,9 @@
       "date_added": null,
       "report_url": "https://verify.janoshik.com/tests/262523-KLOW_Blend_NVQWS6JIFJUJ",
       "dimer_pct": null,
-      "endotoxin": null,
-      "endotoxin_date": null,
-      "endotoxin_report_url": null
+      "endotoxin": "3.614 EU/vial",
+      "endotoxin_date": "2026-12-15",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/262524-KLOW_Blend_XBQZ1ZNZEEEE"
     },
     {
       "product": "BPC-157 / TB-500 Blend 5mg/5mg",
