@@ -3,15 +3,41 @@
   "counted_on": "2026-12-17",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 266,
-    "distinct_products": 124,
-    "reports_with_purity": 200,
-    "avg_purity": 99.02,
+    "total_reports": 268,
+    "distinct_products": 126,
+    "reports_with_purity": 202,
+    "avg_purity": 99.0,
     "min_purity": 93.844,
     "max_purity": 99.99,
-    "below_98_count": 36
+    "below_98_count": 37
   },
   "reports": [
+    {
+      "product": "AHK-Cu 100mg",
+      "batch": "AHK01",
+      "purity_pct": 99.58,
+      "mass": "85.98 mg",
+      "result_date": "2026-11-23",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/253934-AHKCu_XTH75JFYYQCT",
+      "dimer_pct": null,
+      "endotoxin": "3.368 EU/vial",
+      "endotoxin_date": "2026-11-23",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/253935-AHKCu_XQLKS48PXMV7"
+    },
+    {
+      "product": "140iu HGH Kit",
+      "batch": "GGC45",
+      "purity_pct": 95.26,
+      "mass": "14.45 IU",
+      "result_date": "2026-12-15",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/262579-Human_Growth_Hormone_PNN435SFGI31",
+      "dimer_pct": 0.8,
+      "endotoxin": "3.273 EU/vial",
+      "endotoxin_date": "2026-12-15",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/262580-Human_Growth_Hormone_BQNFSKJDMKSF"
+    },
     {
       "product": "Retatrutide 10mg",
       "batch": "RET33",
