@@ -3,15 +3,54 @@
   "counted_on": "2026-12-19",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 268,
+    "total_reports": 271,
     "distinct_products": 126,
-    "reports_with_purity": 202,
-    "avg_purity": 99.0,
+    "reports_with_purity": 205,
+    "avg_purity": 99.01,
     "min_purity": 93.844,
     "max_purity": 99.99,
     "below_98_count": 37
   },
   "reports": [
+    {
+      "product": "Tirzepatide 10mg",
+      "batch": "TZ08",
+      "purity_pct": 99.77,
+      "mass": "10.73 mg",
+      "result_date": "2026-12-15",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/262564-Tirzepatide_ZYPL9VF8LTDI",
+      "dimer_pct": null,
+      "endotoxin": "<1 EU/vial",
+      "endotoxin_date": "2026-12-15",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/262565-Tirzepatide_G1GCQKDR365G"
+    },
+    {
+      "product": "Tirzepatide 30mg",
+      "batch": "TZ09",
+      "purity_pct": 99.79,
+      "mass": "32.49 mg",
+      "result_date": "2026-12-15",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/262567-Tirzepatide_PF7W62RDDA4Z",
+      "dimer_pct": null,
+      "endotoxin": "<1 EU/vial",
+      "endotoxin_date": "2026-12-15",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/262568-Tirzepatide_5239MWDNCJYE"
+    },
+    {
+      "product": "Tirzepatide 60mg",
+      "batch": "TZ10",
+      "purity_pct": 99.76,
+      "mass": "62.02 mg",
+      "result_date": "2026-12-15",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/262570-Tirzepatide_CPMUY1KBTT74",
+      "dimer_pct": null,
+      "endotoxin": "<1 EU/vial",
+      "endotoxin_date": "2026-12-15",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/262571-Tirzepatide_YMW74U88XPHK"
+    },
     {
       "product": "AHK-Cu 100mg",
       "batch": "AHK01",
