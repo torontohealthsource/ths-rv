@@ -3,15 +3,28 @@
   "counted_on": "2026-12-26",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 271,
-    "distinct_products": 126,
-    "reports_with_purity": 205,
+    "total_reports": 272,
+    "distinct_products": 127,
+    "reports_with_purity": 206,
     "avg_purity": 99.01,
     "min_purity": 93.844,
     "max_purity": 99.99,
     "below_98_count": 37
   },
   "reports": [
+    {
+      "product": "Adamax 10mg",
+      "batch": "ADA01",
+      "purity_pct": 98.61,
+      "mass": "10.87 mg",
+      "result_date": "2026-10-27",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/245503-Adamax_TYHCTNDMJTSF",
+      "dimer_pct": null,
+      "endotoxin": "1.479 EU/vial",
+      "endotoxin_date": "2026-10-29",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/245504-Adamax_QWJJFZMMR58C"
+    },
     {
       "product": "Tirzepatide 10mg",
       "batch": "TZ08",
