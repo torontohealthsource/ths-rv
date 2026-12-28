@@ -13,6 +13,19 @@
   },
   "reports": [
     {
+      "product": "Human Chorionic Gonadotropin (hCG) 8500iu",
+      "batch": "HCG07-2",
+      "purity_pct": null,
+      "mass": "8619 IU",
+      "result_date": "2026-07-26",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/203789-Human_Chorionic_Gonadtropin_hCG_7DXIFVN9R585",
+      "dimer_pct": null,
+      "endotoxin": "7.576 EU/vial",
+      "endotoxin_date": "2026-07-10",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/203790-Human_Chorionic_Gonadtropin_hCG_HSSMYXGI178Q"
+    },
+    {
       "product": "Adamax 10mg",
       "batch": "ADA01",
       "purity_pct": 98.61,
@@ -739,19 +752,6 @@
       "endotoxin": "1.421 EU/vial",
       "endotoxin_date": "2026-08-06",
       "endotoxin_report_url": "https://verify.janoshik.com/tests/216572-Eloralintide_IAVUYSHP8UNE"
-    },
-    {
-      "product": "Human Chorionic Gonadotropin 8500iu",
-      "batch": "HCG07",
-      "purity_pct": null,
-      "mass": "8619 IU",
-      "result_date": "2026-07-10",
-      "date_added": null,
-      "report_url": "https://verify.janoshik.com/tests/203789-Human_Chorionic_Gonadtropin_hCG_7DXIFVN9R585",
-      "dimer_pct": null,
-      "endotoxin": "7.576 EU/vial",
-      "endotoxin_date": "2026-07-10",
-      "endotoxin_report_url": "https://verify.janoshik.com/tests/203790-Human_Chorionic_Gonadtropin_hCG_HSSMYXGI178Q"
     },
     {
       "product": "hCG 18,000iu",
