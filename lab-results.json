@@ -3,15 +3,41 @@
   "counted_on": "2026-12-29",
   "source": "https://growthguys.com/coa-library/",
   "totals": {
-    "total_reports": 272,
-    "distinct_products": 127,
-    "reports_with_purity": 206,
-    "avg_purity": 99.01,
+    "total_reports": 274,
+    "distinct_products": 128,
+    "reports_with_purity": 208,
+    "avg_purity": 99.02,
     "min_purity": 93.844,
     "max_purity": 99.99,
     "below_98_count": 37
   },
   "reports": [
+    {
+      "product": "Eloralintide 8mg",
+      "batch": "ELO02",
+      "purity_pct": 99.84,
+      "mass": "8.5 mg",
+      "result_date": "2026-11-24",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/254229-Eloralintide_4TAFTJIMZSGK",
+      "dimer_pct": null,
+      "endotoxin": "2.061 EU/vial",
+      "endotoxin_date": "2026-11-23",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/254230-Eloralintide_DD714PVNGJZR"
+    },
+    {
+      "product": "Thymosin Alpha-1 12.5mg",
+      "batch": "TA04",
+      "purity_pct": 99.9,
+      "mass": "12.04 mg",
+      "result_date": "2026-08-21",
+      "date_added": null,
+      "report_url": "https://verify.janoshik.com/tests/225264-Thymosin_Alpha1_KY6X5FBEAJEZ",
+      "dimer_pct": null,
+      "endotoxin": "4.255 EU/vial",
+      "endotoxin_date": "2026-08-24",
+      "endotoxin_report_url": "https://verify.janoshik.com/tests/225266-Thymosin_Alpha1_GEL26VM4LNHQ"
+    },
     {
       "product": "Human Chorionic Gonadotropin (hCG) 8500iu",
       "batch": "HCG07-2",
